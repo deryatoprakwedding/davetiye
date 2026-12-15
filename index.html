@@ -257,9 +257,17 @@ h2{font-size:12px;font-weight:400;letter-spacing:.42em;text-transform:uppercase;
   var pages = Array.prototype.slice.call(book.querySelectorAll('.page'));
   var noMotion = window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches;
 
-  // Müzik: şimdilik yok; ses düğmesi gizli
-  var mBtn = document.getElementById('music'); mBtn.style.display = 'none';
-  function setSound(){}
+  // Müzik: Derya'nın kendi kaydı (muzik.mp3); ilk dokunuşla başlar, döngüyle çalar
+  var soundOn = false, mBtn = document.getElementById('music'), bgm = new Audio('muzik.mp3');
+  bgm.loop = true; bgm.preload = 'auto'; bgm.volume = .85;
+  function setSound(on){
+    soundOn = on;
+    if(on){ var p = bgm.play(); if(p && p.catch) p.catch(function(){ soundOn = false; mBtn.classList.add('off'); mBtn.setAttribute('aria-pressed', false); }); }
+    else bgm.pause();
+    mBtn.classList.toggle('off', !on); mBtn.setAttribute('aria-pressed', on);
+  }
+  mBtn.addEventListener('click', function(){ setSound(!soundOn); });
+  document.addEventListener('visibilitychange', function(){ if(document.hidden) bgm.pause(); else if(soundOn) bgm.play().catch(function(){}); });
 
   // Sayfalar: her sayfa görününce içeriği sırayla belirir
   var opened = noMotion;
