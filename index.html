@@ -6,12 +6,12 @@
 <meta property="og:description" content="23 Ocak 2027 · Cumartesi">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Derya &amp; Toprak nikah davetiyesi</title>
-<meta name="claude:search" content="Derya ve Toprak'ın nikahı ve nikah yemeği için animasyonlu dijital davetiye. Kabartma çiçekli tam ekran zarf altın mühre dokununca açılır; fildişi damask kağıt üzerinde kemerli sayfalar yukarı kaydırılarak gezilir. Tarih, geri sayım, günün akışı, yol tarifleri ve katılım düğmeleri bulunur. Düğün davetiyesi, e-davetiye, online davetiye.">
+<meta name="claude:search" content="Derya ve Toprak'ın nikahı ve nikah yemeği için animasyonlu dijital davetiye. Kabartma çiçekli tam ekran zarf altın mühre dokununca açılır; mavi-beyaz çini desenli, deniz manzaralı kağıt üzerinde kemerli sayfalar yukarı kaydırılarak gezilir. Tarih, geri sayım, günün akışı, yol tarifleri ve katılım düğmeleri bulunur. Düğün davetiyesi, e-davetiye, online davetiye.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-:root{ /* tek tema: fildişi ve adaçayı yeşili damask kağıt, koyu zeytin yazı, antik altın; tam ekran sayfalar dikey kaydırılır */
-  --paper:#f3ead6; --paper-2:#e8dcc1; --deep:#44432c; --leaf:#6f7352; --gold:#8c6c2c; --gold-soft:#d8c08f; --wine:#5c1320; --out:#2c2d20;
+:root{ /* tek tema: beyaz ve kobalt mavisi çini desenli kağıt, deniz manzarası, lacivert yazı; tam ekran sayfalar dikey kaydırılır */
+  --paper:#f4f8fd; --paper-2:#dfe9f5; --deep:#1c3565; --leaf:#4a6aa5; --gold:#2f5fbd; --gold-soft:#9dbcf0; --wine:#5c1320; --out:#14233f;
   --display:"Cormorant Garamond","Times New Roman",serif; --script:"Pinyon Script","Snell Roundhand",cursive; --body:"Jost","Helvetica Neue",Arial,sans-serif;
   color-scheme:light;
 }
@@ -37,14 +37,14 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--deep);outline-offse
 .js{--o:0s}
 .js .veil{pointer-events:auto;cursor:pointer}
 .js.open .veil{pointer-events:none}
-.env{position:absolute;inset:0;max-width:520px;margin:0 auto;perspective:1400px;background:radial-gradient(circle at 50% 50%,#8f9774 0%,#6a7353 60%,#4a5139 100%);animation:envIn 1.2s ease-out both}
+.env{position:absolute;inset:0;max-width:520px;margin:0 auto;perspective:1400px;background:radial-gradient(circle at 50% 50%,#7fa6e6 0%,#3f6dbb 60%,#23447f 100%);animation:envIn 1.2s ease-out both}
 @keyframes envIn{from{opacity:0;transform:scale(1.06)}}
-.fl{position:absolute;inset:0;filter:drop-shadow(0 3px 7px rgba(50,45,25,.45))}
+.fl{position:absolute;inset:0;filter:drop-shadow(0 3px 7px rgba(15,30,70,.45))}
 .fl i{position:absolute;inset:0;background:url(env.jpg) center/100% 100% no-repeat}
-.fl.l{transform-origin:left}.fl.l i{clip-path:polygon(0 20.6%,50% 46.5%,50% 52%,0 76.9%)}
-.fl.r{transform-origin:right}.fl.r i{clip-path:polygon(100% 20.6%,50% 46.5%,50% 52%,100% 76.9%)}
-.fl.b{transform-origin:bottom}.fl.b i{clip-path:polygon(0 100%,0 76.9%,50% 52%,100% 76.9%,100% 100%)}
-.fl.t{transform-origin:top}.fl.t i{clip-path:polygon(0 0,100% 0,100% 20.6%,50% 46.5%,0 20.6%)}
+.fl.l{transform-origin:left}.fl.l i{clip-path:polygon(0 19.7%,50% 48.5%,50% 50.5%,0 77.2%)}
+.fl.r{transform-origin:right}.fl.r i{clip-path:polygon(100% 19.7%,50% 48.5%,50% 50.5%,100% 77.2%)}
+.fl.b{transform-origin:bottom}.fl.b i{clip-path:polygon(0 100%,0 77.2%,50% 50.5%,100% 77.2%,100% 100%)}
+.fl.t{transform-origin:top}.fl.t i{clip-path:polygon(0 0,100% 0,100% 19.7%,50% 48.5%,0 19.7%)}
 .play.open .fl.t{animation:flipT 1.1s ease-in calc(var(--o,2.4s) + .25s) both}
 .play.open .fl.l{animation:flipL 1s ease-in calc(var(--o,2.4s) + .7s) both}
 .play.open .fl.r{animation:flipR 1s ease-in calc(var(--o,2.4s) + .7s) both}
@@ -55,13 +55,13 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--deep);outline-offse
 @keyframes flipR{to{transform:rotateY(-115deg);opacity:0}}
 .play.open .veil{animation:veilFade .8s ease-in calc(var(--o,2.4s) + 1.9s) both}
 @keyframes veilFade{to{opacity:0;visibility:hidden}}
-.seal{position:absolute;left:50%;top:49.2%;width:31%;aspect-ratio:112/123;margin:-17% 0 0 -15.5%;background:none;border:0;padding:0;cursor:pointer;filter:drop-shadow(0 6px 7px rgba(40,35,15,.5))}
+.seal{position:absolute;left:50%;top:49.6%;width:31%;aspect-ratio:112/123;margin:-17% 0 0 -15.5%;background:none;border:0;padding:0;cursor:pointer;filter:drop-shadow(0 6px 7px rgba(10,25,60,.5))}
 .seal svg{display:block;width:100%;height:100%}
 .play.open .seal{animation:sealOut .6s ease-in var(--o,2.4s) forwards}
 .js.play:not(.open) .seal{animation:pulse 1.2s ease-in-out 1.4s infinite alternate}
 @keyframes pulse{to{transform:scale(1.07);filter:drop-shadow(0 6px 7px rgba(0,0,0,.4)) drop-shadow(0 0 14px rgba(255,236,180,.85))}}
 @keyframes sealOut{to{opacity:0;transform:scale(1.5)}}
-.veil p{position:absolute;left:50%;top:62%;width:max-content;margin-left:-105px;min-width:210px;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.7);box-shadow:1px 2px 6px rgba(60,55,30,.2);text-align:center;font-family:var(--body);font-size:11px;font-weight:400;letter-spacing:.34em;text-transform:uppercase;color:var(--deep);animation:rise .9s ease-out 1.2s both}
+.veil p{position:absolute;left:50%;top:62%;width:max-content;margin-left:-105px;min-width:210px;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.7);box-shadow:1px 2px 6px rgba(20,40,80,.2);text-align:center;font-family:var(--body);font-size:11px;font-weight:400;letter-spacing:.34em;text-transform:uppercase;color:var(--deep);animation:rise .9s ease-out 1.2s both}
 .play.open .veil p{animation:sealOut .4s ease-in var(--o,2.4s) forwards}
 </style>
 <div class="veil" id="veil">
@@ -71,11 +71,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--deep);outline-offse
     <div class="fl t"><i></i></div>
     <button class="seal" id="open" type="button" aria-label="Davetiyeyi aç"><svg viewBox="0 0 120 132" aria-hidden="true">
   <defs>
-    <radialGradient id="sgW" cx="38%" cy="28%" r="80%"><stop offset="0" stop-color="#cdae63"/><stop offset=".5" stop-color="#a07f3c"/><stop offset="1" stop-color="#654d21"/></radialGradient>
-    <radialGradient id="sgP" cx="40%" cy="30%" r="85%"><stop offset="0" stop-color="#cfb26c"/><stop offset="1" stop-color="#94763a"/></radialGradient>
+    <radialGradient id="sgW" cx="38%" cy="28%" r="80%"><stop offset="0" stop-color="#6a97e6"/><stop offset=".5" stop-color="#2f5fbd"/><stop offset="1" stop-color="#16306e"/></radialGradient>
+    <radialGradient id="sgP" cx="40%" cy="30%" r="85%"><stop offset="0" stop-color="#5b8be0"/><stop offset="1" stop-color="#2a56b0"/></radialGradient>
     <filter id="sgBev" x="-10%" y="-10%" width="120%" height="120%">
       <feGaussianBlur in="SourceAlpha" stdDeviation="1.6" result="b"/>
-      <feSpecularLighting in="b" surfaceScale="5" specularConstant=".9" specularExponent="18" lighting-color="#fff3c8" result="s"><fePointLight x="20" y="-10" z="70"/></feSpecularLighting>
+      <feSpecularLighting in="b" surfaceScale="5" specularConstant=".9" specularExponent="18" lighting-color="#ffffff" result="s"><fePointLight x="20" y="-10" z="70"/></feSpecularLighting>
       <feComposite in="s" in2="SourceAlpha" operator="in" result="s2"/>
       <feDiffuseLighting in="b" surfaceScale="5" diffuseConstant="1" lighting-color="#ffffff" result="d"><fePointLight x="20" y="-10" z="90"/></feDiffuseLighting>
       <feComposite in="SourceGraphic" in2="d" operator="arithmetic" k1="1" k2="0" k3="0" k4="0" result="lit"/>
@@ -84,14 +84,14 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--deep);outline-offse
     </filter>
   </defs>
   <path filter="url(#sgBev)" fill="url(#sgW)" d="M60 4c24-1 50 16 53 48 4 18-1 48-17 64-12 12-34 15-50 10C24 121 8 100 6 72 3 50 10 24 30 12 40 6 50 4 60 4z"/>
-  <ellipse cx="60" cy="66" rx="43" ry="51" fill="#8c6f34" opacity=".55"/>
+  <ellipse cx="60" cy="66" rx="43" ry="51" fill="#14306e" opacity=".55"/>
   <ellipse filter="url(#sgBev)" cx="60" cy="66" rx="41" ry="49" fill="url(#sgP)"/>
-  <g filter="url(#sgBev)" fill="none" stroke="#c9ab63" stroke-linecap="round">
+  <g filter="url(#sgBev)" fill="none" stroke="#a9c6f5" stroke-linecap="round">
     <ellipse cx="60" cy="66" rx="35" ry="43" stroke-width="4.500" stroke-dasharray=".1 8.200"/>
     <ellipse cx="60" cy="66" rx="31" ry="39" stroke-width="1.600"/>
     <ellipse cx="60" cy="66" rx="38.500" ry="46.500" stroke-width="1"/>
   </g>
-  <text x="60.6" y="77.8" text-anchor="middle" font-family="'Pinyon Script','Snell Roundhand',cursive" font-size="32" fill="#e6cf95" opacity=".7">D&amp;T</text><text x="60" y="77" text-anchor="middle" font-family="'Pinyon Script','Snell Roundhand',cursive" font-size="32" fill="#5c1320">D&amp;T</text>
+  <text x="60.6" y="77.8" text-anchor="middle" font-family="'Pinyon Script','Snell Roundhand',cursive" font-size="32" fill="#0f2558" opacity=".7">D&amp;T</text><text x="60" y="77" text-anchor="middle" font-family="'Pinyon Script','Snell Roundhand',cursive" font-size="32" fill="#ffffff">D&amp;T</text>
 </svg></button>
     <p id="hint">Davetiyeniz</p>
   </div>
@@ -100,7 +100,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--deep);outline-offse
 <!-- Kağıt: tam ekran sayfalar -->
 <style>
 .frame{position:fixed;inset:0;max-width:520px;margin:0 auto;z-index:1;background:var(--paper-2) url(page.jpg) center/100% 100% no-repeat;box-shadow:0 0 60px rgba(0,0,0,.45)}
-.arch{position:absolute;inset:16px 14px 14px;border:1px solid var(--gold);border-radius:50% 50% 6px 6px/17% 17% 6px 6px;pointer-events:none;z-index:2;box-shadow:inset 0 0 0 5px var(--paper),inset 0 0 0 6px rgba(169,133,69,.45),inset 2px 3px 6px 6px rgba(60,55,30,.12)}
+.arch{position:absolute;inset:16px 14px 14px;border:1px solid var(--gold);border-radius:50% 50% 6px 6px/17% 17% 6px 6px;pointer-events:none;z-index:2;box-shadow:inset 0 0 0 5px var(--paper),inset 0 0 0 6px rgba(47,95,189,.45),inset 2px 3px 6px 6px rgba(20,40,80,.12)}
 .cor{position:absolute;z-index:2;pointer-events:none}
 .cor.tr{right:-26px;top:-18px;width:min(52%,230px);transform:rotate(180deg)}
 .cor.bl{left:-30px;bottom:-30px;width:min(46%,200px)}
@@ -108,7 +108,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--deep);outline-offse
 .play.open .frame{animation:rise 1.2s ease-out calc(var(--o,2.4s) + 2s) both}
 .book{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y mandatory;scrollbar-width:none;overscroll-behavior:contain}
 .book::-webkit-scrollbar{display:none}
-.page{position:relative;min-height:100%;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(10px,2.2vh,20px);padding:clamp(120px,21vh,190px) 50px clamp(150px,26vh,230px);text-align:center}
+.page{position:relative;min-height:100%;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(10px,2.2vh,20px);padding:clamp(110px,19vh,170px) 52px clamp(150px,25vh,220px);text-align:center}
 .js .page .f{opacity:0;transform:translateY(14px);transition:opacity .9s ease,transform .9s ease;transition-delay:calc(var(--i,0)*.22s)}
 .js .page.in .f{opacity:1;transform:none}
 .eyebrow{font-size:11px;font-weight:400;letter-spacing:.36em;text-transform:uppercase;color:var(--gold)}
@@ -119,23 +119,23 @@ h2{font-size:12px;font-weight:400;letter-spacing:.42em;text-transform:uppercase;
 .rule{display:flex;align-items:center;gap:12px;color:var(--gold);width:100%;max-width:200px}
 .rule::before,.rule::after{content:"";flex:1;height:1px;background:currentColor;opacity:.7}
 .rule svg{width:12px}
-.btn{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.45);color:var(--deep);text-decoration:none;font-family:var(--body);font-size:11px;font-weight:400;letter-spacing:.26em;text-transform:uppercase;padding:11px 20px;border-radius:999px;border:1px solid rgba(68,67,44,.45);cursor:pointer;box-shadow:1px 2px 4px rgba(60,55,30,.15)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.8);color:var(--deep);text-decoration:none;font-family:var(--body);font-size:11px;font-weight:400;letter-spacing:.26em;text-transform:uppercase;padding:11px 20px;border-radius:999px;border:1px solid rgba(31,58,107,.45);cursor:pointer;box-shadow:1px 2px 4px rgba(20,40,80,.15)}
 .btn:hover{background:rgba(255,255,255,.8)}
 .btn svg{width:13px;height:13px}
 .btn.solid{background:var(--deep);color:var(--paper);border-color:var(--deep);padding:14px 26px}
-.btn.solid:hover{background:#5a5a3c}
-.swipe{position:absolute;left:50%;bottom:34px;transform:translateX(-50%);z-index:3;font-size:10px;font-weight:400;letter-spacing:.28em;text-transform:uppercase;color:var(--deep);background:rgba(255,255,255,.6);border-radius:999px;padding:9px 16px;pointer-events:none;white-space:nowrap;animation:nudge 1.4s ease-in-out infinite alternate;transition:opacity .4s;box-shadow:1px 2px 6px rgba(60,55,30,.2)}
+.btn.solid:hover{background:#2a4c8c}
+.swipe{position:absolute;left:50%;bottom:34px;transform:translateX(-50%);z-index:3;font-size:10px;font-weight:400;letter-spacing:.28em;text-transform:uppercase;color:var(--deep);background:rgba(255,255,255,.6);border-radius:999px;padding:9px 16px;pointer-events:none;white-space:nowrap;animation:nudge 1.4s ease-in-out infinite alternate;transition:opacity .4s;box-shadow:1px 2px 6px rgba(20,40,80,.2)}
 .swipe.gone{opacity:0}
 @keyframes nudge{to{transform:translate(-50%,-6px)}}
-.snd{position:absolute;right:30px;bottom:30px;z-index:3;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.7);color:var(--deep);font-size:17px;line-height:1;cursor:pointer;display:grid;place-items:center;box-shadow:1px 2px 6px rgba(60,55,30,.25)}
-.snd.off{color:rgba(68,67,44,.4);text-decoration:line-through}
+.snd{position:absolute;right:30px;bottom:30px;z-index:3;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.7);color:var(--deep);font-size:17px;line-height:1;cursor:pointer;display:grid;place-items:center;box-shadow:1px 2px 6px rgba(20,40,80,.25)}
+.snd.off{color:rgba(31,58,107,.4);text-decoration:line-through}
 </style>
 <main class="frame">
   <div class="book" id="book">
 
     <!-- 1: Kapak -->
     <style>
-    .mono{width:96px;height:96px;border-radius:50%;border:1px solid var(--gold);background:rgba(255,255,255,.18);display:grid;place-items:center;font-family:var(--script);font-size:44px;line-height:1;color:var(--deep);flex:none}
+    .mono{width:96px;height:96px;border-radius:50%;border:1px solid var(--gold);background:rgba(255,255,255,.55);display:grid;place-items:center;font-family:var(--script);font-size:44px;line-height:1;color:var(--deep);flex:none}
     .mono b{font-weight:400;font-size:26px;color:var(--gold);margin:0 1px}
     </style>
     <section class="page" id="p1">
@@ -150,8 +150,8 @@ h2{font-size:12px;font-weight:400;letter-spacing:.42em;text-transform:uppercase;
     .date b{font-weight:500;font-size:clamp(72px,22vw,96px);letter-spacing:.02em}
     .date em{font-style:normal;font-size:19px;letter-spacing:.4em;text-transform:uppercase;margin:6px 0 0 .4em}
     .date small{font-family:var(--body);font-size:11px;font-weight:400;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-top:14px}
-    .count{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;width:100%;max-width:236px;align-self:flex-end;margin-right:4%}
-    .count div{padding:6px 2px;border-left:1px solid rgba(169,133,69,.5)}
+    .count{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;width:100%;max-width:250px;background:rgba(255,255,255,.78);border-radius:12px;padding:8px 6px;box-shadow:1px 2px 6px rgba(20,40,80,.15)}
+    .count div{padding:6px 2px;border-left:1px solid rgba(47,95,189,.5)}
     .count div:first-child{border-left:0}
     .count b{display:block;font-family:var(--display);font-size:28px;font-weight:500;line-height:1;font-variant-numeric:tabular-nums}
     .count small{font-size:9px;font-weight:400;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
@@ -163,7 +163,6 @@ h2{font-size:12px;font-weight:400;letter-spacing:.42em;text-transform:uppercase;
       <a class="btn f" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Derya%20%26%20Toprak%20Nikah&amp;dates=20270123T100000Z/20270123T200000Z&amp;location=Ey%C3%BCp%20K%C3%BClt%C3%BCr%20ve%20Sanat%20Merkezi%2C%20Ey%C3%BCpsultan%2C%20%C4%B0stanbul&amp;details=13%3A00%20Nikah%20%E2%80%93%20Ey%C3%BCp%20K%C3%BClt%C3%BCr%20ve%20Sanat%20Merkezi%0A18%3A00%20Nikah%20yeme%C4%9Fi%20%E2%80%93%20%C3%82L%C3%82%20Sar%C4%B1yer" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.500" y="5" width="17" height="15" rx="2"/><path d="M3.500 10h17M8 3v4M16 3v4"/></svg>Takvime ekle
       </a>
-      <p class="eyebrow f">Buluşmaya kalan</p>
       <div class="count f" id="count" aria-live="off">
         <div><b id="cd">–</b><small>Gün</small></div>
         <div><b id="ch">–</b><small>Saat</small></div>
@@ -174,7 +173,7 @@ h2{font-size:12px;font-weight:400;letter-spacing:.42em;text-transform:uppercase;
 
     <!-- 3: Günün akışı -->
     <style>
-    .line{list-style:none;padding:0 0 0 24px;border-left:1px dashed rgba(68,67,44,.45);display:flex;flex-direction:column;gap:clamp(16px,3vh,30px);text-align:left;width:auto;max-width:240px;align-self:flex-end;margin-right:2%}
+    .line{list-style:none;padding:0 0 0 24px;border-left:1px dashed rgba(31,58,107,.45);display:flex;flex-direction:column;gap:clamp(16px,3vh,30px);text-align:left;width:auto;max-width:240px;align-self:flex-end;margin-right:2%}
     .line li{position:relative;display:flex;flex-direction:column;align-items:flex-start}
     .line li::before{content:"";position:absolute;left:-29px;top:14px;width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px var(--paper-2)}
     .line b{font-family:var(--display);font-weight:500;font-size:34px;line-height:1;color:var(--deep);font-variant-numeric:tabular-nums}
@@ -193,12 +192,32 @@ h2{font-size:12px;font-weight:400;letter-spacing:.42em;text-transform:uppercase;
       </ol>
     </section>
 
-    <!-- 4: Katılım -->
+    <!-- 4: Menü -->
+    <style>
+    .menu{list-style:none;padding:0;display:flex;flex-direction:column;align-items:center;gap:clamp(7px,1.4vh,12px);width:100%;max-width:290px}
+    .menu li{display:flex;flex-direction:column;align-items:center}
+    .menu em{font-style:normal;font-size:10px;font-weight:400;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+    .menu p{font-family:var(--display);font-weight:500;font-size:16px;line-height:1.28;margin-top:2px;text-wrap:balance}
+    .menu .two{flex-direction:row;align-items:flex-start;gap:22px}
+    .menu .two div{display:flex;flex-direction:column;align-items:center}
+    </style>
+    <section class="page" id="p4">
+      <h2 class="f">Menü</h2>
+      <ul class="menu">
+        <li class="f"><em>Başlangıçlar</em><p>Erzincan tulum peyniri ve tereyağı · Taş fırından balon ekmek · Çiğköfte</p></li>
+        <li class="f"><em>Mezeler</em><p>4 peynirli Girit ezme · Tirokafteri · Köpoğlu · Kuru cacık · Humus</p></li>
+        <li class="f two"><div><em>Ara Sıcak</em><p>Başpınar çıtır lahmacun</p></div><div><em>Salata</em><p>Gavurdağı salata</p></div></li>
+        <li class="f"><em>Ana Yemek · Seçmeli</em><p>Adana zırh kebap · Kuzu şiş · Yaprak kanat · Tavuk şiş</p></li>
+        <li class="f"><em>Kapanış</em><p>Nikah pastası</p></li>
+      </ul>
+    </section>
+
+    <!-- 5: Katılım -->
     <style>
     .rsvp{display:flex;flex-direction:column;align-items:center;gap:10px}
     .fine{font-size:10px;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:var(--leaf);max-width:30ch}
     </style>
-    <section class="page" id="p4">
+    <section class="page" id="p5">
       <h2 class="f">Katılımınız</h2>
       <p class="lede f">Lütfen katılım durumunuzu bizimle paylaşın.</p>
       <div class="rsvp f">
