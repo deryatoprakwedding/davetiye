@@ -142,8 +142,6 @@ h2{font-size:12px;font-weight:400;letter-spacing:.42em;text-transform:uppercase;
       <div class="mono f" aria-hidden="true"><div>D<b>&amp;</b>T</div></div>
       <p class="eyebrow f">Nikah Davetiyesi</p>
       <h1 class="f">Derya <em>ve</em> Toprak</h1>
-      <div class="rule f" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#dot"/></svg></div>
-      <p class="lede f">Bir ömür, birlikte.</p>
     </section>
 
     <!-- 2: Davet, tarih ve geri sayım -->
@@ -237,50 +235,46 @@ h2{font-size:12px;font-weight:400;letter-spacing:.42em;text-transform:uppercase;
   var pages = Array.prototype.slice.call(book.querySelectorAll('.page'));
   var noMotion = window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches;
 
-  // Müzik: Pachelbel'in Re majör Kanon'u (kamu malı), yaylı ve arp tınısıyla Web Audio'da çalınır; ilk dokunuşla başlar
+  // Müzik: özgün, İtalyan serenadı havasında 6/8'lik ezgi (mandolin tremolosu ve gitar eşliği), Web Audio ile; ilk dokunuşla başlar
   var ac = null, master = null, soundOn = false, nextT = 0, pass = 0, mBtn = document.getElementById('music');
-  var B = 1.25;
-  var BASS = [146.83,110,123.47,92.5,98,73.42,98,110];
-  var CH = [[293.66,369.99,440],[277.18,329.63,440],[293.66,369.99,493.88],[277.18,369.99,440],[293.66,392,493.88],[293.66,369.99,440],[293.66,392,493.88],[277.18,329.63,440]];
-  var M1 = [739.99,659.25,587.33,554.37,493.88,440,493.88,554.37];
-  var M2 = [587.33,554.37,493.88,440,392,369.99,392,329.63];
-  function pluck(f, t, vol){
-    [[1,1],[2,.25]].forEach(function(p){
-      var o = ac.createOscillator(), g = ac.createGain();
-      o.type = p[0] === 1 ? 'triangle' : 'sine'; o.frequency.value = f*p[0];
-      g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(vol*p[1], t+.012); g.gain.exponentialRampToValueAtTime(.0001, t+1.7);
-      o.connect(g); g.connect(master); o.start(t); o.stop(t+1.8);
-    });
+  var E8 = .21;
+  var N = {B4:493.88,C5:523.25,D5:587.33,E5:659.25,Fs5:739.99,G5:783.99,A5:880,B5:987.77,C6:1046.5};
+  var MEL = [[['B4',3],['D5',3]],[['G5',4],['Fs5',1],['E5',1]],[['D5',3],['Fs5',3]],[['A5',6]],[['A5',2],['G5',1],['Fs5',2],['E5',1]],[['D5',3],['C5',3]],[['B4',3],['D5',3]],[['G5',6]],
+             [['E5',3],['G5',3]],[['C6',4],['B5',1],['A5',1]],[['G5',3],['D5',3]],[['B5',6]],[['A5',2],['B5',1],['A5',2],['Fs5',1]],[['E5',3],['D5',3]],[['G5',6]],[['G5',4]]];
+  var G = [98,146.83,[246.94,293.66,392]], D7 = [146.83,110,[261.63,369.99,440]], C = [130.81,98,[329.63,392,523.25]];
+  var HARM = [G,G,D7,D7,D7,D7,G,G,C,C,G,G,D7,D7,G,G];
+  function strike(f, t, vol, dec){
+    var o = ac.createOscillator(), o2 = ac.createOscillator(), g = ac.createGain(), lp = ac.createBiquadFilter();
+    o.type = 'triangle'; o2.type = 'sawtooth'; o.frequency.value = f; o2.frequency.value = f*2.003;
+    lp.type = 'lowpass'; lp.frequency.value = 3600;
+    var g2 = ac.createGain(); g2.gain.value = .18;
+    g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(vol, t+.006); g.gain.exponentialRampToValueAtTime(.0001, t+dec);
+    o.connect(g); o2.connect(g2); g2.connect(g); g.connect(lp); lp.connect(master);
+    o.start(t); o2.start(t); o.stop(t+dec+.05); o2.stop(t+dec+.05);
   }
-  function bow(f, t, len, vol){
-    var o = ac.createOscillator(), o2 = ac.createOscillator(), lp = ac.createBiquadFilter(), g = ac.createGain(), v = ac.createOscillator(), vg = ac.createGain();
-    o.type = 'sawtooth'; o2.type = 'sawtooth'; o.frequency.value = f; o2.frequency.value = f*1.004;
-    v.frequency.value = 5.2; vg.gain.value = f*.005; v.connect(vg); vg.connect(o.frequency); vg.connect(o2.frequency);
-    lp.type = 'lowpass'; lp.frequency.value = Math.min(2600, f*4); lp.Q.value = .4;
-    g.gain.setValueAtTime(.0001, t); g.gain.linearRampToValueAtTime(vol, t+.28); g.gain.setValueAtTime(vol, t+len-.1); g.gain.linearRampToValueAtTime(.0001, t+len+.35);
-    o.connect(lp); o2.connect(lp); lp.connect(g); g.connect(master);
-    [o,o2,v].forEach(function(n){ n.start(t); n.stop(t+len+.4); });
+  function mandolin(f, t, eighths, vol){
+    if(eighths <= 1){ strike(f, t, vol, .5); return; }
+    var len = eighths*E8 - .03, step = .068;
+    for(var k = 0; k*step < len; k++) strike(f, t + k*step, vol*(k === 0 ? 1 : .55 + Math.random()*.2), .2);
   }
   function loopAt(t0){
-    var stage = Math.min(pass, 2 + pass % 2); pass++;
-    for(var i=0;i<8;i++){
-      var t = t0 + i*B, c = CH[i];
-      bow(BASS[i], t, B, .05);
-      [c[0],c[1],c[2],c[1]].forEach(function(f, k){ pluck(f, t + k*B/4, .075); });
-      if(stage >= 1) bow(M1[i], t, B, .028);
-      if(stage >= 2) bow(M2[i], t, B, .022);
-      if(stage >= 3) pluck(M1[i]*2, t + B/2, .03);
+    var soft = pass++ % 2 === 1;
+    for(var i=0;i<16;i++){
+      var t = t0 + i*6*E8, h = HARM[i], x = 0;
+      strike(h[0], t, .16, 1.1); strike(h[1], t + 3*E8, .12, .9);
+      [1,2,4,5].forEach(function(e){ h[2].forEach(function(f, k){ strike(f, t + e*E8 + k*.012, .045, .45); }); });
+      MEL[i].forEach(function(n){ mandolin(N[n[0]] * (soft ? .5 : 1), t + x*E8, n[1], soft ? .1 : .085); x += n[1]; });
     }
   }
-  function pump(){ if(!ac || !soundOn) return; while(nextT < ac.currentTime + 1.5){ loopAt(nextT); nextT += 8*B; } }
+  function pump(){ if(!ac || !soundOn) return; while(nextT < ac.currentTime + 1.5){ loopAt(nextT); nextT += 96*E8; } }
   function setSound(on){
     try{
       if(!ac){
         var AC = window.AudioContext || window.webkitAudioContext; ac = new AC();
         master = ac.createGain(); master.gain.value = .6; master.connect(ac.destination);
-        var d1 = ac.createDelay(1), d2 = ac.createDelay(1), fb = ac.createGain(), wet = ac.createGain(), lp = ac.createBiquadFilter();
-        d1.delayTime.value = .23; d2.delayTime.value = .37; fb.gain.value = .38; wet.gain.value = .3; lp.type = 'lowpass'; lp.frequency.value = 2600;
-        master.connect(d1); d1.connect(d2); d2.connect(lp); lp.connect(fb); fb.connect(d1); d1.connect(wet); d2.connect(wet); wet.connect(ac.destination);
+        var d1 = ac.createDelay(1), fb = ac.createGain(), wet = ac.createGain(), lp = ac.createBiquadFilter();
+        d1.delayTime.value = .19; fb.gain.value = .3; wet.gain.value = .22; lp.type = 'lowpass'; lp.frequency.value = 2400;
+        master.connect(d1); d1.connect(lp); lp.connect(fb); fb.connect(d1); d1.connect(wet); wet.connect(ac.destination);
         nextT = ac.currentTime + .5; setInterval(pump, 400);
       }
       soundOn = on; if(on){ ac.resume(); pump(); } else ac.suspend();
