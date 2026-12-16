@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta property="og:title" content="Derya &amp; Toprak · Nikah Davetiyesi">
+<meta property="og:description" content="23 Ocak 2027 · 13:00 · Eyüp Kültür ve Sanat Merkezi">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Derya &amp; Toprak nikah daveti</title>
+<meta name="claude:search" content="Derya ve Toprak'ın nikah töreni için animasyonlu dijital davetiye. Kabartma çiçekli tam ekran zarf altın mühre dokununca açılır; mavi-beyaz çini desenli, deniz manzaralı kağıt üzerinde kemerli sayfalar yukarı kaydırılarak gezilir. Tarih, geri sayım, nikah yeri, yol tarifi ve katılım düğmeleri bulunur. Düğün davetiyesi, e-davetiye, online davetiye.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{ /* tek tema: beyaz ve kobalt mavisi çini desenli kağıt, deniz manzarası, lacivert yazı; tam ekran sayfalar dikey kaydırılır */
+  --paper:#f4f8fd; --paper-2:#dfe9f5; --deep:#1c3565; --leaf:#4a6aa5; --gold:#2f5fbd; --gold-soft:#9dbcf0; --wine:#5c1320; --out:#14233f;
+  --display:"Cormorant Garamond","Times New Roman",serif; --script:"Pinyon Script","Snell Roundhand",cursive; --body:"Jost","Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:var(--out);color:var(--deep);font-family:var(--body);font-weight:300;font-size:17px;line-height:1.55;overflow:hidden;position:relative}
+a:focus-visible,button:focus-visible{outline:2px solid var(--deep);outline-offset:3px}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.veil{display:none!important}}
+</style>
+</head>
+<body class="play open">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  
+  <symbol id="dot" viewBox="0 0 24 24"><path d="M12 2c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- Açılış: tam ekran zarf -->
+<style>
+.veil{display:none;position:fixed;inset:0;z-index:20;pointer-events:none;overflow:hidden;background:var(--out)}
+.play .veil{display:block}
+.js{--o:0s}
+.js .veil{pointer-events:auto;cursor:pointer}
+.js.open .veil{pointer-events:none}
+.env{position:absolute;inset:0;max-width:520px;margin:0 auto;perspective:1400px;background:radial-gradient(circle at 50% 50%,#7fa6e6 0%,#3f6dbb 60%,#23447f 100%);animation:envIn 1.2s ease-out both}
+@keyframes envIn{from{opacity:0;transform:scale(1.06)}}
+.fl{position:absolute;inset:0;filter:drop-shadow(0 3px 7px rgba(15,30,70,.45))}
+.fl i{position:absolute;inset:0;background:url(../../env.jpg) center/100% 100% no-repeat}
+.fl.l{transform-origin:left}.fl.l i{clip-path:polygon(0 19.7%,50% 48.5%,50% 50.5%,0 77.2%)}
+.fl.r{transform-origin:right}.fl.r i{clip-path:polygon(100% 19.7%,50% 48.5%,50% 50.5%,100% 77.2%)}
+.fl.b{transform-origin:bottom}.fl.b i{clip-path:polygon(0 100%,0 77.2%,50% 50.5%,100% 77.2%,100% 100%)}
+.fl.t{transform-origin:top}.fl.t i{clip-path:polygon(0 0,100% 0,100% 19.7%,50% 48.5%,0 19.7%)}
+.play.open .fl.t{animation:flipT 1.1s ease-in calc(var(--o,2.4s) + .25s) both}
+.play.open .fl.l{animation:flipL 1s ease-in calc(var(--o,2.4s) + .7s) both}
+.play.open .fl.r{animation:flipR 1s ease-in calc(var(--o,2.4s) + .7s) both}
+.play.open .fl.b{animation:flipB 1s ease-in calc(var(--o,2.4s) + .9s) both}
+@keyframes flipT{to{transform:rotateX(-115deg);opacity:0}}
+@keyframes flipB{to{transform:rotateX(115deg);opacity:0}}
+@keyframes flipL{to{transform:rotateY(115deg);opacity:0}}
+@keyframes flipR{to{transform:rotateY(-115deg);opacity:0}}
+.play.open .veil{animation:veilFade .8s ease-in calc(var(--o,2.4s) + 1.9s) both}
+@keyframes veilFade{to{opacity:0;visibility:hidden}}
+.seal{position:absolute;left:50%;top:49.6%;width:31%;aspect-ratio:112/123;margin:-17% 0 0 -15.5%;background:none;border:0;padding:0;cursor:pointer;filter:drop-shadow(0 6px 7px rgba(10,25,60,.5))}
+.seal svg{display:block;width:100%;height:100%}
+.play.open .seal{animation:sealOut .6s ease-in var(--o,2.4s) forwards}
+.js.play:not(.open) .seal{animation:pulse 1.2s ease-in-out 1.4s infinite alternate}
+@keyframes pulse{to{transform:scale(1.07);filter:drop-shadow(0 6px 7px rgba(0,0,0,.4)) drop-shadow(0 0 14px rgba(255,236,180,.85))}}
+@keyframes sealOut{to{opacity:0;transform:scale(1.5)}}
+.veil p{position:absolute;left:50%;top:62%;width:max-content;margin-left:-105px;min-width:210px;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.7);box-shadow:1px 2px 6px rgba(20,40,80,.2);text-align:center;font-family:var(--body);font-size:11px;font-weight:400;letter-spacing:.34em;text-transform:uppercase;color:var(--deep);animation:rise .9s ease-out 1.2s both}
+.play.open .veil p{animation:sealOut .4s ease-in var(--o,2.4s) forwards}
+</style>
+<div class="veil" id="veil">
+  <div class="env">
+    <div class="fl l"><i></i></div><div class="fl r"><i></i></div>
+    <div class="fl b"><i></i></div>
+    <div class="fl t"><i></i></div>
+    <button class="seal" id="open" type="button" aria-label="Davetiyeyi aç"><svg viewBox="0 0 120 132" aria-hidden="true">
+  <defs>
+    <radialGradient id="sgW" cx="38%" cy="28%" r="80%"><stop offset="0" stop-color="#6a97e6"/><stop offset=".5" stop-color="#2f5fbd"/><stop offset="1" stop-color="#16306e"/></radialGradient>
+    <radialGradient id="sgP" cx="40%" cy="30%" r="85%"><stop offset="0" stop-color="#5b8be0"/><stop offset="1" stop-color="#2a56b0"/></radialGradient>
+    <filter id="sgBev" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.6" result="b"/>
+      <feSpecularLighting in="b" surfaceScale="5" specularConstant=".9" specularExponent="18" lighting-color="#ffffff" result="s"><fePointLight x="20" y="-10" z="70"/></feSpecularLighting>
+      <feComposite in="s" in2="SourceAlpha" operator="in" result="s2"/>
+      <feDiffuseLighting in="b" surfaceScale="5" diffuseConstant="1" lighting-color="#ffffff" result="d"><fePointLight x="20" y="-10" z="90"/></feDiffuseLighting>
+      <feComposite in="SourceGraphic" in2="d" operator="arithmetic" k1="1" k2="0" k3="0" k4="0" result="lit"/>
+      <feComposite in="lit" in2="SourceAlpha" operator="in" result="lit2"/>
+      <feComposite in="s2" in2="lit2" operator="arithmetic" k1="0" k2=".8" k3="1" k4="0"/>
+    </filter>
+  </defs>
+  <path filter="url(#sgBev)" fill="url(#sgW)" d="M60 4c24-1 50 16 53 48 4 18-1 48-17 64-12 12-34 15-50 10C24 121 8 100 6 72 3 50 10 24 30 12 40 6 50 4 60 4z"/>
+  <ellipse cx="60" cy="66" rx="43" ry="51" fill="#14306e" opacity=".55"/>
+  <ellipse filter="url(#sgBev)" cx="60" cy="66" rx="41" ry="49" fill="url(#sgP)"/>
+  <g filter="url(#sgBev)" fill="none" stroke="#a9c6f5" stroke-linecap="round">
+    <ellipse cx="60" cy="66" rx="35" ry="43" stroke-width="4.500" stroke-dasharray=".1 8.200"/>
+    <ellipse cx="60" cy="66" rx="31" ry="39" stroke-width="1.600"/>
+    <ellipse cx="60" cy="66" rx="38.500" ry="46.500" stroke-width="1"/>
+  </g>
+  <text x="60.6" y="77.8" text-anchor="middle" font-family="'Pinyon Script','Snell Roundhand',cursive" font-size="32" fill="#0f2558" opacity=".7">D&amp;T</text><text x="60" y="77" text-anchor="middle" font-family="'Pinyon Script','Snell Roundhand',cursive" font-size="32" fill="#ffffff">D&amp;T</text>
+</svg></button>
+    <p id="hint">Davetiyeniz</p>
+  </div>
+</div>
+
+<!-- Kağıt: tam ekran sayfalar -->
+<style>
+.frame{position:fixed;inset:0;max-width:520px;margin:0 auto;z-index:1;background:var(--paper-2) url(../../page.jpg) center/100% 100% no-repeat;box-shadow:0 0 60px rgba(0,0,0,.45)}
+.arch{position:absolute;inset:16px 14px 14px;border:1px solid var(--gold);border-radius:50% 50% 6px 6px/17% 17% 6px 6px;pointer-events:none;z-index:2;box-shadow:inset 0 0 0 5px var(--paper),inset 0 0 0 6px rgba(47,95,189,.45),inset 2px 3px 6px 6px rgba(20,40,80,.12)}
+.cor{position:absolute;z-index:2;pointer-events:none}
+.cor.tr{right:-26px;top:-18px;width:min(52%,230px);transform:rotate(180deg)}
+.cor.bl{left:-30px;bottom:-30px;width:min(46%,200px)}
+.cor.br{right:-34px;bottom:-30px;width:min(34%,150px);transform:scaleX(-1)}
+.play.open .frame{animation:rise 1.2s ease-out calc(var(--o,2.4s) + 2s) both}
+.book{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y mandatory;scrollbar-width:none;overscroll-behavior:contain}
+.book::-webkit-scrollbar{display:none}
+.page{position:relative;min-height:100%;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(10px,2.2vh,20px);padding:clamp(110px,19vh,170px) 52px clamp(150px,25vh,220px);text-align:center}
+.js .page .f{opacity:0;transform:translateY(14px);transition:opacity .9s ease,transform .9s ease;transition-delay:calc(var(--i,0)*.22s)}
+.js .page.in .f{opacity:1;transform:none}
+.eyebrow{font-size:11px;font-weight:400;letter-spacing:.36em;text-transform:uppercase;color:var(--gold)}
+h1{font-family:var(--display);font-weight:500;font-size:clamp(42px,13vw,58px);line-height:1.02;letter-spacing:.04em;text-transform:uppercase;color:var(--deep);text-wrap:balance}
+h1 em{display:block;font-family:var(--script);font-style:normal;text-transform:none;letter-spacing:0;font-size:.6em;color:var(--gold);margin:4px 0}
+h2{font-size:12px;font-weight:400;letter-spacing:.42em;text-transform:uppercase;color:var(--deep)}
+.lede{font-family:var(--display);font-style:italic;font-size:clamp(21px,6.2vw,25px);line-height:1.4;max-width:24ch;text-wrap:balance}
+.rule{display:flex;align-items:center;gap:12px;color:var(--gold);width:100%;max-width:200px}
+.rule::before,.rule::after{content:"";flex:1;height:1px;background:currentColor;opacity:.7}
+.rule svg{width:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.8);color:var(--deep);text-decoration:none;font-family:var(--body);font-size:11px;font-weight:400;letter-spacing:.26em;text-transform:uppercase;padding:11px 20px;border-radius:999px;border:1px solid rgba(31,58,107,.45);cursor:pointer;box-shadow:1px 2px 4px rgba(20,40,80,.15)}
+.btn:hover{background:rgba(255,255,255,.8)}
+.btn svg{width:13px;height:13px}
+.btn.solid{background:var(--deep);color:var(--paper);border-color:var(--deep);padding:14px 26px}
+.btn.solid:hover{background:#2a4c8c}
+.swipe{position:absolute;left:50%;bottom:34px;transform:translateX(-50%);z-index:3;font-size:10px;font-weight:400;letter-spacing:.28em;text-transform:uppercase;color:var(--deep);background:rgba(255,255,255,.6);border-radius:999px;padding:9px 16px;pointer-events:none;white-space:nowrap;animation:nudge 1.4s ease-in-out infinite alternate;transition:opacity .4s;box-shadow:1px 2px 6px rgba(20,40,80,.2)}
+.swipe.gone{opacity:0}
+@keyframes nudge{to{transform:translate(-50%,-6px)}}
+.snd{position:absolute;right:30px;bottom:30px;z-index:3;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.7);color:var(--deep);font-size:17px;line-height:1;cursor:pointer;display:grid;place-items:center;box-shadow:1px 2px 6px rgba(20,40,80,.25)}
+.snd.off{color:rgba(31,58,107,.4);text-decoration:line-through}
+</style>
+<main class="frame">
+  <div class="book" id="book">
+
+    <!-- 1: Kapak -->
+    <style>
+    .mono{width:96px;height:96px;border-radius:50%;border:1px solid var(--gold);background:rgba(255,255,255,.55);display:grid;place-items:center;font-family:var(--script);font-size:44px;line-height:1;color:var(--deep);flex:none}
+    .mono b{font-weight:400;font-size:26px;color:var(--gold);margin:0 1px}
+    </style>
+    <section class="page" id="p1">
+      <div class="mono f" aria-hidden="true"><div>D<b>&amp;</b>T</div></div>
+      <p class="eyebrow f">Nikah Davetiyesi</p>
+      <h1 class="f">Derya <em>ve</em> Toprak</h1>
+    </section>
+
+    <!-- 2: Davet, tarih ve geri sayım -->
+    <style>
+    .date{font-family:var(--display);color:var(--deep);display:flex;flex-direction:column;align-items:center;line-height:1}
+    .date b{font-weight:500;font-size:clamp(72px,22vw,96px);letter-spacing:.02em}
+    .date em{font-style:normal;font-size:19px;letter-spacing:.4em;text-transform:uppercase;margin:6px 0 0 .4em}
+    .date small{font-family:var(--body);font-size:11px;font-weight:400;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-top:14px}
+    .count{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;width:100%;max-width:250px;background:rgba(255,255,255,.78);border-radius:12px;padding:8px 6px;box-shadow:1px 2px 6px rgba(20,40,80,.15)}
+    .count div{padding:6px 2px;border-left:1px solid rgba(47,95,189,.5)}
+    .count div:first-child{border-left:0}
+    .count b{display:block;font-family:var(--display);font-size:28px;font-weight:500;line-height:1;font-variant-numeric:tabular-nums}
+    .count small{font-size:9px;font-weight:400;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+    .count.done{display:block;font-family:var(--display);font-style:italic;font-size:20px}
+    </style>
+    <section class="page" id="p2">
+      <p class="lede f" style="max-width:19ch;font-size:clamp(19px,5.6vw,23px);margin-top:26px">Hayatımızın en özel gününde sizi de aramızda görmekten mutluluk duyarız.</p>
+      <div class="date f"><b>23</b><em>Ocak 2027</em><small>Cumartesi</small></div>
+      <a class="btn f" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Derya%20%26%20Toprak%20Nikah&amp;dates=20270123T100000Z/20270123T110000Z&amp;location=Ey%C3%BCp%20K%C3%BClt%C3%BCr%20ve%20Sanat%20Merkezi%2C%20Ey%C3%BCpsultan%2C%20%C4%B0stanbul" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.500" y="5" width="17" height="15" rx="2"/><path d="M3.500 10h17M8 3v4M16 3v4"/></svg>Takvime ekle
+      </a>
+      <div class="count f" id="count" aria-live="off">
+        <div><b id="cd">–</b><small>Gün</small></div>
+        <div><b id="ch">–</b><small>Saat</small></div>
+        <div><b id="cm">–</b><small>Dakika</small></div>
+        <div><b id="cs">–</b><small>Saniye</small></div>
+      </div>
+    </section>
+
+    <!-- 3: Günün akışı -->
+    <style>
+    .hour{font-family:var(--display);font-weight:500;font-size:clamp(64px,19vw,84px);line-height:1;font-variant-numeric:tabular-nums}
+    .venue{font-family:var(--display);font-weight:500;font-size:clamp(22px,6.4vw,27px);line-height:1.2;max-width:14ch;text-wrap:balance}
+    .venue small{display:block;white-space:nowrap;font-family:var(--body);font-weight:400;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-top:8px}
+    .line{list-style:none;padding:0 0 0 24px;border-left:1px dashed rgba(31,58,107,.45);display:flex;flex-direction:column;gap:clamp(16px,3vh,30px);text-align:left;width:auto;max-width:240px;align-self:flex-end;margin-right:2%}
+    .line li{position:relative;display:flex;flex-direction:column;align-items:flex-start}
+    .line li::before{content:"";position:absolute;left:-29px;top:14px;width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px var(--paper-2)}
+    .line b{font-family:var(--display);font-weight:500;font-size:34px;line-height:1;color:var(--deep);font-variant-numeric:tabular-nums}
+    .line em{font-style:normal;font-size:11px;font-weight:400;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-top:6px}
+    .line strong{font-family:var(--display);font-weight:500;font-size:22px;line-height:1.2;margin-top:6px}
+    .line small{font-size:13px;letter-spacing:.06em;margin-top:2px}
+    .line .btn{margin-top:12px;padding:9px 16px;font-size:10px}
+    </style>
+    <section class="page" id="p3">
+      <h2 class="f">Nikah Töreni</h2>
+      <p class="hour f">13:00</p>
+      <p class="venue f">Eyüp Kültür ve Sanat Merkezi<small>Eyüpsultan · İstanbul</small></p>
+      <a class="btn solid f" href="https://www.google.com/maps/search/?api=1&amp;query=Ey%C3%BCp%20K%C3%BClt%C3%BCr%20ve%20Sanat%20Merkezi%2C%20Ey%C3%BCpsultan%2C%20%C4%B0stanbul" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg>Yol tarifi al</a>
+    </section>
+
+    <!-- 5: Katılım -->
+    <style>
+    .rsvp{display:flex;flex-direction:column;align-items:center;gap:10px}
+    .fine{font-size:10px;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:var(--leaf);max-width:30ch}
+    </style>
+    <section class="page" id="p5">
+      <h2 class="f">Katılımınız</h2>
+      <p class="lede f">Lütfen katılım durumunuzu bizimle paylaşın.</p>
+      <div class="rsvp f">
+        <a class="btn solid" href="https://wa.me/905069174564?text=Derya%20ve%20Toprak%27%C4%B1n%2023%20Ocak%20nikah%C4%B1na%20kat%C4%B1laca%C4%9F%C4%B1m%20%F0%9F%A4%8D" target="_blank" rel="noopener">Katılacağım</a>
+        <a class="btn" href="https://wa.me/905069174564?text=Derya%20ve%20Toprak%27%C4%B1n%2023%20Ocak%20nikah%C4%B1na%20%2B1%20ile%20kat%C4%B1laca%C4%9F%C4%B1m%20%F0%9F%A4%8D" target="_blank" rel="noopener">+1 ile katılacağım</a>
+        <a class="btn" href="https://wa.me/905069174564?text=Derya%20ve%20Toprak%27%C4%B1n%2023%20Ocak%20nikah%C4%B1na%20maalesef%20kat%C4%B1lamayaca%C4%9F%C4%B1m%2C%20akl%C4%B1m%20sizde%20%F0%9F%A4%8D" target="_blank" rel="noopener">Katılamayacağım</a>
+      </div>
+      <p class="lede f" style="font-size:19px;max-width:20ch;align-self:flex-end">Sizi görmek bizi çok mutlu edecek.</p>
+    </section>
+  </div>
+  <div class="swipe" id="swipe" aria-hidden="true">Yukarı kaydır ↑</div>
+  <button class="snd off" id="music" type="button" aria-label="Müziği aç veya kapat" aria-pressed="false">♪</button>
+</main>
+
+<script>
+(function(){
+  // Geri sayım: 23 Ocak 2027, 13:00 İstanbul (nikah saati)
+  var target = Date.parse('2027-01-23T13:00:00+03:00');
+  var box = document.getElementById('count');
+  var ids = ['cd','ch','cm','cs'].map(function(i){return document.getElementById(i)});
+  function two(n){return n<10?'0'+n:''+n}
+  function tick(){
+    var d = target - Date.now();
+    if(d <= 0){ box.className='count done f'; box.textContent = d > -12*3600e3 ? 'Bugün birlikteyiz.' : 'Bizimle olduğunuz için teşekkür ederiz.'; clearInterval(timer); return; }
+    var s = Math.floor(d/1000);
+    ids[0].textContent = Math.floor(s/86400);
+    ids[1].textContent = two(Math.floor(s%86400/3600));
+    ids[2].textContent = two(Math.floor(s%3600/60));
+    ids[3].textContent = two(s%60);
+  }
+  var timer = setInterval(tick,1000); tick();
+
+  var body = document.body, book = document.getElementById('book'), swipe = document.getElementById('swipe');
+  var pages = Array.prototype.slice.call(book.querySelectorAll('.page'));
+  var noMotion = window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+  // Müzik: Derya'nın kendi kaydı (muzik.mp3); ilk dokunuşla başlar, döngüyle çalar
+  var soundOn = false, mBtn = document.getElementById('music'), bgm = new Audio('../../muzik.mp3');
+  bgm.loop = true; bgm.preload = 'auto'; bgm.volume = .85;
+  function setSound(on){
+    soundOn = on;
+    if(on){ var p = bgm.play(); if(p && p.catch) p.catch(function(){ soundOn = false; mBtn.classList.add('off'); mBtn.setAttribute('aria-pressed', false); }); }
+    else bgm.pause();
+    mBtn.classList.toggle('off', !on); mBtn.setAttribute('aria-pressed', on);
+  }
+  mBtn.addEventListener('click', function(){ setSound(!soundOn); });
+  document.addEventListener('visibilitychange', function(){ if(document.hidden) bgm.pause(); else if(soundOn) bgm.play().catch(function(){}); });
+
+  // Katılım yanıtı: varsayılan alıcı Derya; adres ?toprak ile açılırsa Toprak
+  if(/toprak/i.test(location.search + location.hash)) Array.prototype.forEach.call(document.querySelectorAll('.rsvp a'), function(a){ a.href = a.href.replace('905069174564','905069174564'); });
+
+  // Sayfalar: her sayfa görününce içeriği sırayla belirir
+  var opened = noMotion;
+  pages.forEach(function(p){ Array.prototype.forEach.call(p.querySelectorAll('.f'), function(el, i){ el.style.setProperty('--i', i); }); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        e.target._vis = e.isIntersecting;
+        if(!e.isIntersecting) return;
+        swipe.classList.toggle('gone', e.target === pages[pages.length-1]);
+        if(opened) e.target.classList.add('in');
+      });
+    }, {root:book, threshold:.5});
+    pages.forEach(function(p){ io.observe(p); });
+  } else { opened = true; pages.forEach(function(p){ p.classList.add('in'); }); }
+  if(!noMotion){
+    body.classList.add('js'); body.classList.remove('open');
+    document.getElementById('hint').textContent = 'Açmak için mühre dokunun';
+    document.getElementById('veil').addEventListener('click', function(){
+      if(body.classList.contains('open')) return;
+      setSound(true); body.classList.add('open');
+      setTimeout(function(){ opened = true; pages.forEach(function(p){ if(p._vis || p === pages[0] && book.scrollTop < 10) p.classList.add('in'); }); }, 2600);
+    });
+  }
+  var rp = document.getElementById('replay'); if(rp) rp.addEventListener('click',function(){
+    book.scrollTo({top:0}); if(noMotion) return;
+    opened = false; pages.forEach(function(p){ p.classList.remove('in'); });
+    body.classList.remove('play','open'); void body.offsetWidth; body.classList.add('play');
+  });
+})();
+</script>
+</body>
+</html>
